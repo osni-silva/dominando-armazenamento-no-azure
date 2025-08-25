@@ -1,0 +1,2 @@
+# dominando-armazenamento-no-azure
+Conceitos essenciais de armazenamento na Azure, entendendo os diferentes tipos de serviços oferecidos (como Blob Storage, File Shares, Queues e Tables) e quando utilizá-los. Também explorou aspectos de redundância, escalabilidade, segurança e custos, além das boas práticas de gerenciamento e integração com outras soluções da nuvem. Assim, consolidou uma visão clara de como armazenar, proteger e otimizar dados de forma eficiente dentro do ecossistema Azure.
